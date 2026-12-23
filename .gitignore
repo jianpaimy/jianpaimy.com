@@ -1,0 +1,21 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local env / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Build briefs kept local (contain third-party company details, not part of the site)
+SPEC.txt
+tihuan.txt
